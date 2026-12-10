@@ -55,4 +55,7 @@
 
     <!-- The radius of the enrollment progress bar, in dp -->
     <integer name="config_udfpsEnrollProgressBar" translatable="false">90</integer>
+
+    <!-- Hide Safety & emergency: EmergencyInfo is not part of the build -->
+    <bool name="config_show_emergency_settings">false</bool>
 </resources>
